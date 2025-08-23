@@ -1,21 +1,23 @@
-import Header from "@/components/Header";
 import HeroSection from "@/components/HeroSection";
-import FacultyProfile from "@/components/FacultyProfile";
 import PublicationsSection from "@/components/PublicationsSection";
 import PatentsSection from "@/components/PatentsSection";
 import CommercializationSection from "@/components/CommercializationSection";
-import Footer from "@/components/Footer";
 
 const Index = () => {
   return (
-    <div className="min-h-screen bg-background">
-      <Header />
-      <HeroSection />
-      <FacultyProfile />
-      <PublicationsSection />
-      <PatentsSection />
-      <CommercializationSection />
-      <Footer />
+    <div className="min-h-screen">
+      <div id="hero">
+        <HeroSection />
+      </div>
+      <div id="publications">
+        <PublicationsSection />
+      </div>
+      <div id="patents">
+        <PatentsSection />
+      </div>
+      <div id="commercialization">
+        <CommercializationSection />
+      </div>
     </div>
   );
 };
